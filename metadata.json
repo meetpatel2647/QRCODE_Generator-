@@ -1,0 +1,9 @@
+{
+  "name": "QuickCode Pro",
+  "description": "Professional-grade matrix and linear identifier generator with industrial technical visualization.",
+  "requestFramePermissions": [
+    "clipboard-read",
+    "clipboard-write"
+  ],
+  "majorCapabilities": []
+}
